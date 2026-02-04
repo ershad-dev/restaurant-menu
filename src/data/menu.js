@@ -1,6 +1,12 @@
 // ⬅️ import ها همیشه اول
 import friesImg from "@/assets/images/frise.jpg";
-
+import soupImg from "@/assets/images/soup.jpg";
+import pizzaImg from "@/assets/images/pizza.jpg";
+import chelokebabImg from "@/assets/images/kebab.webp";
+import cheescackImg from "@/assets/images/cheescack.webp";
+import moosImg from "@/assets/images/moos.webp";
+import nooshabeImg from "@/assets/images/nooshabe.webp";
+import orangjuiceImg from "@/assets/images/orangjuice.webp";
 export const categories = [
   { id: 1, title: "پیش‌غذا" },
   { id: 2, title: "غذای اصلی" },
@@ -23,7 +29,7 @@ export const menuItems = [
     description: "سوپ خوشمزه",
     price: 45000,
     categoryId: 1,
-    image: "https://via.placeholder.com/80"
+    image: soupImg
   },
   {
     id: 3,
@@ -31,7 +37,7 @@ export const menuItems = [
     description: "پیتزا با پنیر موزارلا و سس مخصوص",
     price: 185000,
     categoryId: 2,
-    image: "https://via.placeholder.com/80"
+    image: pizzaImg
   },
   {
     id: 4,
@@ -39,7 +45,7 @@ export const menuItems = [
     description: "کباب خوشمزه با برنج",
     price: 160000,
     categoryId: 2,
-    image: "https://via.placeholder.com/80"
+    image: chelokebabImg
   },
   {
     id: 5,
@@ -47,7 +53,7 @@ export const menuItems = [
     description: "چیزکیک با طعم شکلات تلخ",
     price: 95000,
     categoryId: 3,
-    image: "https://via.placeholder.com/80"
+    image: cheescackImg
   },
   {
     id: 6,
@@ -55,7 +61,7 @@ export const menuItems = [
     description: "موس نرم و خوشمزه",
     price: 90000,
     categoryId: 3,
-    image: "https://via.placeholder.com/80"
+    image: moosImg
   },
   {
     id: 7,
@@ -63,7 +69,7 @@ export const menuItems = [
     description: "نوشابه خنک",
     price: 25000,
     categoryId: 4,
-    image: "https://via.placeholder.com/80"
+    image: nooshabeImg
   },
   {
     id: 8,
@@ -71,6 +77,6 @@ export const menuItems = [
     description: "آبمیوه تازه",
     price: 35000,
     categoryId: 4,
-    image: "https://via.placeholder.com/80"
+    image: orangjuiceImg
   },
 ];

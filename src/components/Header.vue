@@ -94,10 +94,14 @@
 </template>
 
 <script>
+import foodImage from "@/assets/images/header.webp";
+
 export default {
   name: "Header",
-  data() {
-    return {
+data() {
+  return {
+    foodImage, // ✅ این خیلی مهمه
+      
       links: [
         { name: "خانه", href: "/" },
         { name: "منو", href: "/menu" },
@@ -108,7 +112,6 @@ export default {
       mobileOpen: false,
       showMobileSearch: false,
       searchText: "",
-      foodImage: "/path/to/food.jpg",
     };
   },
   methods: {
@@ -173,10 +176,10 @@ export default {
 
 /* ================= FOOD IMAGE ================= */
 .food-banner img {
-  width: 120px;
-  height: 80px;
+  width: 50px;
+  height: 50px;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 100%;
 }
 
 /* ================= DESKTOP NAV ================= */
